@@ -24,4 +24,20 @@ Everyone is welcome to contribute, but please follow repository etiquette.
 * Keep pull requests concise, list issues addressed, and make it easy to pull them.
 
 ## Coding Standards
-In the name of preventing conflict and keeping the codebase clean, I an implementing the **[exact same standards of Laravel contributors](http://laravel.com/docs/4.2/contributions#coding-style)**
+In the name of preventing conflict and keeping the codebase clean, I am implementing the **[exact same standards of Laravel contributors](http://laravel.com/docs/4.2/contributions#coding-style)**.
+
+> Laravel follows the [PSR-0](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-0.md) and [PSR-1](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-1-basic-coding-standard.md) coding standards. In addition to these standards, the following coding standards should be followed:
+>
+> * The class namespace declaration must be on the same line as `<?php`.
+> * A class' opening `{` must be on the same line as the class name.
+> * Functions and control structures must use Allman style braces.
+> Indent with tabs, align with spaces.
+
+"Allman style braces" refer to having a curly-brace on a new line at the same level of indentation as the conditional itself.
+
+```
+if (condition)
+{
+	// Code here.
+}
+```
