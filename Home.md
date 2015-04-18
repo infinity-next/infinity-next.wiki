@@ -1,4 +1,4 @@
-**Larachan** is an imageboard using the [Laravel Framework](https://github.com/laravel/laravel). It was conceived as a way to replace what [8chan](https://8ch.net) runs on. The Tinyboard+Vichan codebase has aged poorly and needs to be replaced.
+**Larachan** is an imageboard using the [Laravel Framework](https://github.com/laravel/laravel). It was conceived as a way to replace what [8chan](https://8ch.net) runs on. The Tinyboard+Vichan codebase has aged poorly and I felt the world was ready for a redo.
 
 # License
 Larachan is distributed under the [MIT License](http://choosealicense.com/licenses/mit/).
