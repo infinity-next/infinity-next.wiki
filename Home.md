@@ -15,6 +15,13 @@ However, you also agree that:
 
 While not binding, I do ask that users link back to this git repository or to http://larachan.org on their website. Sharing is caring. ♥
 
+# Requirements
+Larachan runs on Laravel 5 and has the same requirements.
+
+* `PHP 5.4` or greater.
+  * `php5-mycrypt` for bcrypt functions.
+  * `php5-curl` for Stripe.
+
 # Contributing
 Everyone is welcome to contribute, but please follow repository etiquette.
 
