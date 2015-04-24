@@ -21,6 +21,7 @@ Larachan runs on Laravel 5 and has the same requirements.
 * `PHP 5.4` or greater.
   * `php5-mycrypt` for bcrypt functions.
   * `php5-curl` for Stripe.
+  * `php5-gd` for captcha codes.
 
 # Contributing
 Everyone is welcome to contribute, but please follow repository etiquette.
