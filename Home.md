@@ -12,6 +12,7 @@ In short:
 However, you also agree that:
 * Infinity Next & Contributors are not liable for this software and any damage it may do.
 * Infinity Next & Contributors are not liable if this software is used to break the law.
+* You will not sell copies or modifications of this source code (no sublicensing).
 
 The AGPL3 license is designed to protect the end user by keeping modified copies of the source open and free.
 
