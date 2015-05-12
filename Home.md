@@ -12,7 +12,7 @@ In short:
 However, you also agree that:
 * Infinity Next & Contributors are not liable for this software and any damage it may do.
 * Infinity Next & Contributors are not liable if this software is used to break the law.
-* You will not redistribute modifications of Infinity Next under any license other than the [AGPL 3.0](http://choosealicense.com/licenses/agpl-3.0/).
+* You will make your modified source open in a conventional manner (like Github) under the [AGPL 3.0](http://choosealicense.com/licenses/agpl-3.0/) license.
 
 While not binding, I do ask that users link back to this git repository or to https://infinitydev.org on their website. Sharing is caring. ♥
 
