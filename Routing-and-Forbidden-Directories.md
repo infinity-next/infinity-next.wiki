@@ -5,7 +5,7 @@ Examples:
 `infintiydev.org/anime`
 `infintiydev.org/whatever`
 
-The imageboard with the largest number of boards is (8chan)[https://8ch.net], which has something in the area of 8,000 boards. A lot of these boards are designed with the expressed intent of breaking the server, choosing names like "`null`" or "`con`" (an illegal directory name on Windows). With Laravel, no directory is actually created on the harddrive, so we don't have to worry about banning names, but we did need to worry about where to store user account information and other tools.
+The imageboard with the largest number of boards is [8chan](https://8ch.net), which has something in the area of 8,000 boards. A lot of these boards are designed with the expressed intent of breaking the server, choosing names like "`null`" or "`con`" (an illegal directory name on Windows). With Laravel, no directory is actually created on the harddrive, so we don't have to worry about banning names, but we did need to worry about where to store user account information and other tools.
 
 The directory `/cp/` is currently the only reserved directory in the system, and it should be used to prefix all services. The following are examples of that.
 
