@@ -6,13 +6,14 @@ Infinity Next is distributed under the [AGPL 3.0](http://choosealicense.com/lice
 In short:
 * You may use Infinity Next for any reason you please.
 * You may modify Infinity Next as you see fit.
-* You may distribute modifications of Infinity Next with the same license.
 * You may profit with Infinity Next.
+* You *must* distribute modifications of Infinity Next under the [AGPL 3.0](http://choosealicense.com/licenses/agpl-3.0/) license in a conventional format.
 
 However, you also agree that:
 * Infinity Next & Contributors are not liable for this software and any damage it may do.
 * Infinity Next & Contributors are not liable if this software is used to break the law.
-* You will make your modified source open in a conventional manner (like Github) under the [AGPL 3.0](http://choosealicense.com/licenses/agpl-3.0/) license.
+
+The AGPL3 license is designed to protect the end user by keeping modified copies of the source open and free.
 
 While not binding, I do ask that users link back to this git repository or to https://infinitydev.org on their website. Sharing is caring. ♥
 
