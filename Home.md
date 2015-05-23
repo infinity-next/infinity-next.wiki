@@ -45,9 +45,12 @@ Infinity Next is currently below its first release version. When it is finished,
 Everyone is welcome to contribute, but please follow repository etiquette.
 
 * Fork the repository.
-* Raise an issue for everything you fix.
+* Raise a separate issue for everything you intend to fix.
+* Plan your fix and allow for discussion.
 * Tie your commits to issues.
 * Keep pull requests concise, list issues addressed, and make it easy to pull them.
+
+It would benefit you to make sure your solution has the OK before writing any code.
 
 ## Coding Standards
 In the name of preventing conflict and keeping the codebase clean, I am implementing the **[exact same standards of Laravel contributors](http://laravel.com/docs/4.2/contributions#coding-style)**.
