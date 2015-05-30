@@ -12,7 +12,7 @@ However, you also agree that:
 * Infinity Next & Contributors are not liable for this software and any damage it may do.
 * Infinity Next & Contributors are not liable if this software is used to break the law.
 * You will not sell copies or modifications of this source code (no sublicensing).
-* You *must* distribute modifications of Infinity Next under the [AGPL 3.0](http://choosealicense.com/licenses/agpl-3.0/) license in a conventional format.
+* You *must* distribute modifications of Infinity Next under the [AGPL 3.0](http://choosealicense.com/licenses/agpl-3.0/) license in a conventional format, if you put the code on a public domain..
 
 The AGPL3 license is designed to protect the end user by keeping modified copies of the source open and free.
 
