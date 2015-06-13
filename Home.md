@@ -22,7 +22,7 @@ While not binding, I do ask that users link back to this git repository or to ht
 Larachan runs on Laravel 5 and has the same requirements.
 
 * `PHP 5.4` or greater.
-  * `php5-mycrypt` for bcrypt functions.
+  * `php5-mcrypt` for bcrypt functions.
   * `php5-curl` for Stripe.
   * `php5-gd` for captcha codes and other image manipulation.
 
@@ -32,8 +32,8 @@ When installing from source,
 # Installation
 Infinity Next is currently below its first release version. When it is finished, a compiled archive will be available with an installation process. Right now, however, you must build it yourself and have access to a command line interface.
 
-1. Pull the code and navigate to the directory where the `.env` file is.
-2. Edit the `.env` to your liking. This is where you enter database details.
+1. Pull the code and navigate to the directory where the `.env.example` file is
+2. Copy that to `.env` and edit to your liking. This is where you enter database details, mailbox details, and more.
 3. Issue the command `composer update` and wait as 3rd party libraries are added.
 4. Issue the command `php artisan migrate` or `./artisan migrate`
 5. Issue the command `php artisan db:seed` or `./artisan db:seed`
