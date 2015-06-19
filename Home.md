@@ -36,9 +36,9 @@ Infinity Next is currently below its first release version. When it is finished,
 2. Copy that to `.env` and edit to your liking. This is where you enter database details, mailbox details, and more.
 3. Issue the command `composer update` and wait as 3rd party libraries are added.
 4. Issue the command `php artisan migrate` or `./artisan migrate`
-5. Issue the command `php artisan db:seed` or `./artisan db:seed`
+5. Issue the command `php artisan key:generate` or `./artisan key:generate`
+6. Issue the command `php artisan db:seed` or `./artisan db:seed`
     * Take note of the Admin account password that will be created for you.
-6. Restart your PHP daemon, using a command such as `service apache2 restart` or `service php5-fpm restart`.
 7. You should now have a `/test/` board. The admin account will be named `Admin`.
 
 # Contributing
